@@ -106,17 +106,6 @@ Create a sheet with the columns your workflow expects, for example:
 - **Automatic run:** once published, the Schedule Trigger runs it once every day at the configured time.
 <img width="1916" height="912" alt="n8n image" src="https://github.com/user-attachments/assets/1d87a831-1ed6-4af6-afc8-f78140932956" />
 
----
-
-## 📁 Repository Structure
-
-```
-.
-├── README.md
-├── workflow.json        # Exported n8n workflow
-└── screenshots/
-    └── workflow.png     # Screenshot of the workflow canvas
-```
 
 ---
 
